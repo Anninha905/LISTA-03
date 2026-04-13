@@ -3,13 +3,11 @@
     var b = parseInt(prompt("Digite o valor da prova B: "));
     var c = parseInt(prompt("Digite o valor da prova C: "));
 
-    if (a > b) {
-        document.write("A sequência será: ");
-    }
-    else if (a > c) {
-        document.write("A sequência será: ");
-    }
-    else if (b > c) {
-        document.write("A sequência será: ");
+
+    if (a <= b , a <= c) {
+        if (b <= c)
+        document.write("A sequência será: " + a + ", " + b + ", " + c);
+    } else {
+        document.write("A sequência será: " + a + ", " + c + ", " + b);
     }
 </script>

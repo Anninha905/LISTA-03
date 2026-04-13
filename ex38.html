@@ -1,3 +1,16 @@
 <script>
-    
+    var a = parseInt(prompt("Digite o valor da prova A: "));
+    var b = parseInt(prompt("Digite o valor da prova B: "));
+    var c = parseInt(prompt("Digite o valor da prova C: "));
+    var soma = a + b;
+
+    if (soma < c) {
+        document.write("A soma de A + B é menor que C: " + c)
+    }
+    else if (soma > c) {
+        document.write("A soma de A + B é maior que C: " + c)
+    }
+    else if (soma = c) {
+        document.write("A soma de A + B é igual a C: " + c)
+    }
 </script>

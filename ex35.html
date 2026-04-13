@@ -1,3 +1,17 @@
 <script>
+    var nome = parseInt(prompt("Digite o nome do candidato: "));
+    var p = parseInt(prompt("Nota da prova de Português: "));
+    var m = parseInt(prompt("Nota da prova de Matemática: "));
+    var c = parseInt(prompt("Nota da prova de Conhecimentos Gerais: "));
+    var media = p + m + c / 3;
+
+    document.write("A nota de português é: " + p + "<br>");
+    document.write("A nota de Matemática é: " + m + "<br>");
+    document.write("A nota de Conhecimentos Gerais é: " + c + "<br>");
     
+    if (media >= 7) {
+        document.write(nome + " " + "aprovado!");
+    } else if (media < 5) {
+        document.write(nome + " " + "reprovado!");
+    }
 </script>

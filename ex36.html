@@ -1,3 +1,43 @@
 <script>
+    var corretor1 = prompt("Nome do corretor 1: ");
+    var venda1 = parseFloat(prompt("Valor das vendas do corretor 1: "));
     
+    var corretor2= prompt("Nome do corretor 2: ");
+    var venda2 = parseFloat(prompt("Valor das vendas do corretor 2: "));
+
+    var corretor3 = prompt("Nome do corretor 3: ");
+    var venda3 = parseFloat(prompt("Valor das vendas do corretor 3: "));
+
+    var comissao1, comissao2, comissao3;
+    var totalVendas = venda1 + venda2 + venda3;
+
+    if (venda1 > 50000) {
+        comissao1 = venda1 * 0.12;
+    } else if (venda1 >= 30000) {
+        comissao1 = venda1 * 0.095;
+    } else {
+        comissao1 = venda1 * 0.07;
+    }
+
+    if (venda2 > 50000) {
+        comissao2 = venda2 * 0.12;
+    } else if (venda2 >= 30000) {
+        comissao2 = venda2 * 0.095;
+    } else {
+        comissao2 = venda2 * 0.07;
+    }
+
+    if (venda3 > 50000) {
+        comissao3 = venda3 * 0.12;
+    } else if (venda3 >= 30000) {
+        comissao3 = venda3 * 0.095;
+    } else {
+        comissao3 = venda3 * 0.07;
+    }
+
+    document.write("Relatório de Vendas: " + "<br><br>");
+    document.write("Nome: " + corretor1 + ", " + "Venda: R$ " + venda1 + ", " + "Comissão: R$ " + comissao1.toFixed(2) + "<br>");
+    document.write("Nome: " + corretor2 + ", " + "Venda: R$ " + venda2 + ", " + "Comissão: R$ " + comissao2.toFixed(2) + "<br>");
+    document.write("Nome: " + corretor3 + ", " + "Venda: R$ " + venda3 + ", " + "Comissão: R$ " + comissao3.toFixed(2) + "<br>");
+    document.write("Total de vendas: R$ " + totalVendas.toFixed(2));
 </script>

@@ -1,13 +1,22 @@
 <script>
-    var a = parseInt(prompt("Digite o valor da prova A: "));
-    var b = parseInt(prompt("Digite o valor da prova B: "));
-    var c = parseInt(prompt("Digite o valor da prova C: "));
-
-
+    var a = parseInt(prompt("Digite o valor de A: "));
+    var b = parseInt(prompt("Digite o valor de B: "));
+    var c = parseInt(prompt("Digite o valor de C: "));
+    
     if (a <= b , a <= c) {
-        if (b <= c)
-        document.write("A sequência será: " + a + ", " + b + ", " + c);
-    } else {
-        document.write("A sequência será: " + a + ", " + c + ", " + b);
+        if (b <= c) {
+        document.write(a + ", " + b + ", " + c);
+    }   else {
+        document.write(a + ", " + c + ", " + b);
+    } } else if (b <= a , b <= c) {
+        if (a <= c) {
+        document.write(b + ", " + a + ", " + c);
+    }   else {
+        document.write(b + ", " + c + ", " + a);
+    } } else if (c <= a , c <= b)
+       if (a <= b) {
+        document.write(c + ", " + a + ", " + b);
+    }   else {
+        document.write(c + ", " + b + ", " + a);
     }
 </script>

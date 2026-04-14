@@ -1,3 +1,19 @@
 <script>
-    
+    var salarioMinimo = parseFloat(prompt("Digite o valor do salário Mínimo: "));
+    var carrosVendidos = parseFloat(prompt("Digite a quantidade de carros vendidos: "));
+    var valorVendas = parseFloat(prompt("Digite o valor total das vendas: "));
+
+    var salarioFixo = salarioMinimo * 2;
+    var comissaocarros = carrosVendidos * 50;
+    var comissaoVendas = valorVendas * 0.50;
+    var salarioTotal = salarioFixo + comissaocarros + comissaoVendas;
+
+    document.write("Salário Mínimo: R$ " + salarioMinimo + "<br>");
+    document.write("Carros Vendidos: " + carrosVendidos + "<br>");
+    document.write("Valor total das Vendas: " + valorVendas + "<br>");
+
+    document.write("Salário Mínimo (2 Mínimos): R$ " + salarioFixo + "<br>");
+    document.write("Comissão de Carros: " + comissaocarros + "<br>");
+    document.write("Comissão sobre Vendas: " + comissaoVendas.toFixed(2) + "<br><br>");
+    document.write("Salário Total: R$ " + salarioTotal.toFixed(2));
 </script>

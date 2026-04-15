@@ -1,10 +1,11 @@
 <script>
-    var nome = parseInt(prompt("Digite o nome do candidato: "));
-    var p = parseInt(prompt("Nota da prova de Português: "));
-    var m = parseInt(prompt("Nota da prova de Matemática: "));
-    var c = parseInt(prompt("Nota da prova de Conhecimentos Gerais: "));
+    var nome = (prompt("Digite o nome do candidato: "));
+    var p = parseFloat(prompt("Nota da prova de Português: "));
+    var m = parseFloat(prompt("Nota da prova de Matemática: "));
+    var c = parseFloat(prompt("Nota da prova de Conhecimentos Gerais: "));
     var media = p + m + c / 3;
 
+    document.write("Média do Candidadto: " + media);
     document.write("A nota de português é: " + p + "<br>");
     document.write("A nota de Matemática é: " + m + "<br>");
     document.write("A nota de Conhecimentos Gerais é: " + c + "<br>");
